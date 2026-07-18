@@ -1,6 +1,6 @@
-# Math Gym: Gamified Quantitative Finance Training
+# Math Gym: Interactive Mental Math Drills
 
-Math Gym is a feature-rich, interactive Android application designed for quantitative finance aspirants, traders, and software engineers. Built entirely with Kotlin and Jetpack Compose, it features games and drills to build speed and intuition for quant interviews, mental arithmetic, derivative pricing, and statistical analysis.
+Math Gym is a feature-rich, interactive Android application designed to build rapid mental math calculation speed. Built entirely with Kotlin and Jetpack Compose, it features games and drills to practice mental arithmetic, percentage changes, estimation, logarithmic calculations, and probability.
 
 ## Key Features
 
@@ -13,27 +13,21 @@ Math Gym is a feature-rich, interactive Android application designed for quantit
    - Rapid-fire 60-second multiple-choice arithmetic game.
    - Compete against the clock to score points and build raw calculation speed under strict time pressure.
 
-3. **Market Pattern Simulator**
-   - Interactive financial time-series chart generator.
-   - Learn to recognize market regimes and random processes visually.
-   - Identify models including:
-     - Trend Upward / Downward
-     - Mean Reverting (Ornstein-Uhlenbeck style)
-     - Random Walk (Geometric Brownian Motion)
+3. **Pattern Simulator**
+   - Interactive chart generator.
+   - Practice identifying different mathematical curves and time-series patterns:
+     - Upward / Downward Trends
+     - Mean Reverting shapes
+     - Random Walks
      - Volatility Spikes
-     - Jump Diffusion processes
+     - Jump Diffusion curves
 
-4. **Option Intuition Game**
-   - Visual option payoff diagram matcher.
-   - Learn to map payoff charts with their respective derivatives strategies:
-     - Plain Vanilla Calls & Puts
-     - Straddle Payoffs
-     - Butterfly Spreads
-     - Iron Condor Spreads
-     - Covered Calls
+4. **Payoff Intuition Game**
+   - Visual payoff diagram matcher.
+   - Match dynamic graphs with their correct mathematical curve classifications and spread layouts.
 
 5. **Probability Dungeon (RPG)**
-   - Battle quantitative finance monsters (like the Bayesian Dragon!) in a gamified RPG.
+   - Battle math monsters (like the Bayesian Dragon!) in a gamified RPG.
    - Attack and defend by solving probability questions, conditional probabilities, permutations, and combinatorics.
 
 6. **Custom Arithmetic Drill (Zetamac Style)**
@@ -45,7 +39,7 @@ Math Gym is a feature-rich, interactive Android application designed for quantit
    - Go to your personal mistakes ledger to review details and re-attempt missed questions under a strict re-evaluation timer.
 
 8. **AI Coach & Daily Math Hacks**
-   - Integrated AI Coach that evaluates your profile statistics (Level, Streaks, Mistakes) to generate strategic, professional advice.
+   - Integrated AI Coach that evaluates your profile statistics (Level, Streaks, Mistakes) to generate strategic, professional math-training tips.
    - Get a daily mathematical shortcut (Daily Math Hack) every 24 hours to expand your mental math toolkit.
 
 ---
